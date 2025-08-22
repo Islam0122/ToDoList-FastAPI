@@ -1,0 +1,45 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.sqlite3
+
+# Venv
+.venv/
+env/
+venv/
+ENV/
+
+# IDEs
+.vscode/
+.idea/
+*.sublime-project
+*.sublime-workspace
+
+# Logs
+*.log
+
+# Migrations (если не хотите хранить версии миграций)
+# alembic/versions/
+
+# Docker
+*.env
+*.docker
+docker-compose.override.yml
+
+# MacOS
+.DS_Store
+
+# Pytest
+.cache/
+.pytest_cache/
+
+# Coverage
+htmlcov/
+.coverage
+
+# Byte-compiled / optimized / DLL files
+*.pyc
+*.pyo
+*.pyd
